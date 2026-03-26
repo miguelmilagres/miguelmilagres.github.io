@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <nav><a href="../index.html">Voltar</a></nav>
+      <h1>Calculadora Simples</h1>
+      <p>Script que realiza as quatro operações matemáticas básicas.</p>
+    </header>
+    <hr />
+    <main>
+      <section>
+        <h2>Código</h2>
+        <pre>
+          <code>
+function calcular(a, b, operacao) {
+  if (operacao === "+") {
+    return a + b;
+  } else if (operacao === "-") {
+    return a - b;
+  } else if (operacao === "*") {
+    return a * b;
+  } else if (operacao === "/") {
+    if (b === 0) {
+      return "Erro: divisão por zero!";
+    }
+    return a / b;
+  } else {
+    return "Operação inválida.";
+  }
+}
+
+let numero1   = Number(prompt("Digite o primeiro número:"));
+let numero2   = Number(prompt("Digite o segundo número:"));
+let operacao  = prompt("Digite a operação (+, -, *, /):");
+
+let resultado = calcular(numero1, numero2, operacao);
+
+alert(numero1 + " " + operacao + " " + numero2 + " = " + resultado);
+          </code>
+        </pre>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>Feito com <strong>HTML</strong> por Miguel Milagres &copy; 2026</p>
+      <a href="#">Voltar ao topo</a>
+    </footer>
+  </body>
+</html>
